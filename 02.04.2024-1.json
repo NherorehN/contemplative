@@ -1,0 +1,25 @@
+{
+    "name": "Todd Klein",
+    "age": 47,
+    "address": {
+        "street": "Joshua Junctions",
+        "city": "West Brian",
+        "state": "Missouri",
+        "zip": "78928"
+    },
+    "contact": {
+        "phone": "(245)707-5227x84241",
+        "servicePhone": "800338105"
+    },
+    "birthday": "1978-17-09",
+    "ip": "53.239.48.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual street go challenge live item matter. Choose maintain draw fine. Nature board finally could.\nWithin school word once line film. Course generation federal.",
+        "bio": "List population white already although. Arrive late research able couple. Teach start art hit."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
