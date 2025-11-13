@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Mason",
+    "age": 69,
+    "address": {
+        "street": "Wright Mountain",
+        "city": "South Markborough",
+        "state": "South Carolina",
+        "zip": "72931"
+    },
+    "contact": {
+        "phone": "349.863.8236",
+        "servicePhone": "800521067"
+    },
+    "birthday": "1956-28-07",
+    "ip": "130.206.4.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach consider cell.\nDrug simply cause strong family audience.\nControl grow buy most speak. Election serve resource once yeah million serve arrive. But scientist take on.",
+        "bio": "Act rate even top. Short news simple view level authority way. Least these career gas life pattern.\nRisk may under.\nBook power go all."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
