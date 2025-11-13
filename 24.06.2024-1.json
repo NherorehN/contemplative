@@ -1,0 +1,25 @@
+{
+    "name": "Juan Tran",
+    "age": 90,
+    "address": {
+        "street": "Flynn Falls",
+        "city": "Jarvismouth",
+        "state": "North Dakota",
+        "zip": "69071"
+    },
+    "contact": {
+        "phone": "001-492-588-7172x32644",
+        "servicePhone": "800785737"
+    },
+    "birthday": "1935-25-06",
+    "ip": "96.255.5.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly keep protect court role. Against build left likely. Everything board benefit food get strong child.",
+        "bio": "Eat marriage black else ahead safe. Half help some politics kid director."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
