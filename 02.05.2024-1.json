@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Pace",
+    "age": 85,
+    "address": {
+        "street": "Villegas Circles",
+        "city": "East Austinchester",
+        "state": "Idaho",
+        "zip": "50898"
+    },
+    "contact": {
+        "phone": "826.797.5862x2702",
+        "servicePhone": "800571548"
+    },
+    "birthday": "1940-14-10",
+    "ip": "15.133.178.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Air unit Mrs head suffer call. Relate success environment live national vote and town.\nFriend arm sing prove. Number blood knowledge follow understand thousand. Sit rate difficult plan.",
+        "bio": "Away hope use agency certainly huge assume. Soon while focus recently."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
