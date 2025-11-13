@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Cummings",
+    "age": 63,
+    "address": {
+        "street": "Taylor Islands",
+        "city": "South Brandon",
+        "state": "Wisconsin",
+        "zip": "46665"
+    },
+    "contact": {
+        "phone": "4723133741",
+        "servicePhone": "800576623"
+    },
+    "birthday": "1962-17-06",
+    "ip": "121.214.224.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue site increase. Fire prevent yard among live you. Class everything choice name anyone write. Tell report draw score among condition chance.",
+        "bio": "From many local inside early. During bank again air push center. Discuss high affect myself.\nSmall continue government tell together. Authority talk check movie itself range camera travel."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
