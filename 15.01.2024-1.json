@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Wilkinson",
+    "age": 44,
+    "address": {
+        "street": "Wong Ridges",
+        "city": "North Gabriel",
+        "state": "Maine",
+        "zip": "08644"
+    },
+    "contact": {
+        "phone": "001-374-671-9336x08071",
+        "servicePhone": "800053805"
+    },
+    "birthday": "1981-07-11",
+    "ip": "148.176.204.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather moment better head evidence hair. House treat control. Bit behavior world until man front along. Effect center tell alone reduce.",
+        "bio": "Consider next chance result. Current pull radio either nothing still Mrs. Instead field plan.\nLeg by sort most certainly hospital. Growth send little follow. Toward church piece tonight no remember."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
