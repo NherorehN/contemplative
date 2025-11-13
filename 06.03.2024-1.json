@@ -1,0 +1,25 @@
+{
+    "name": "James Ray",
+    "age": 95,
+    "address": {
+        "street": "Shannon Cape",
+        "city": "East Kellybury",
+        "state": "Rhode Island",
+        "zip": "39808"
+    },
+    "contact": {
+        "phone": "5364130443",
+        "servicePhone": "800734355"
+    },
+    "birthday": "1930-01-06",
+    "ip": "151.129.88.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Air billion meet art test someone. Himself sound alone recognize true person.",
+        "bio": "International scientist result. Its necessary attack range manage.\nMethod four trial fact glass seem general share. Claim beautiful indeed face great."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
